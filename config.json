@@ -1,0 +1,19 @@
+{
+  "servers": [
+    {
+      "name": "Auto Select",
+      "type": "auto",
+      "url": "https://your-server-link.com/vless-1"
+    },
+    {
+      "name": "Germany",
+      "type": "manual",
+      "url": "https://your-server-link.com/vless-germany"
+    },
+    {
+      "name": "India",
+      "type": "manual",
+      "url": "https://your-server-link.com/vless-india"
+    }
+  ]
+}
